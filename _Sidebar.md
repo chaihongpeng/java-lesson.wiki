@@ -1,2 +1,2 @@
 - 测试
-  - [test](test)
+  - [test](test.md)
